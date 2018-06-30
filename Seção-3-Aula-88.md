@@ -1,2 +1,2 @@
-![](https://i.imgur.com/jedZTdC.png)
+![](https://i.imgur.com/QIfgJeH.png)
 Sobre como acessar dados em diferentes estruturas do CPP.
